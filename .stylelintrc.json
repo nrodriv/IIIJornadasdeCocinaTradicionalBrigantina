@@ -1,0 +1,87 @@
+{
+  "plugins": [
+    "stylelint-scss",
+    "stylelint-order",
+    "stylelint-selector-bem-pattern"
+  ],
+  "rules": {
+    "max-nesting-depth": [
+      3,
+      {
+        "message": "Se ha detectado un nivel de anidamiento demasiado alto. Mantén un máximo de 3 niveles para favorecer la legibilidad y una cascada más predecible."
+      }
+    ],
+    "selector-max-id": [
+      0,
+      {
+        "message": "Se ha detectado el uso de un selector por id. Utiliza clases para mantener la coherencia, reutilización y una especificidad controlada."
+      }
+    ],
+    "comment-no-empty": [
+      true,
+      {
+        "message": "Se ha detectado un comentario vacío. Elimínalo para mantener el código limpio."
+      }
+    ],
+    "block-no-empty": [
+      true,
+      {
+        "message": "Se ha detectado un bloque vacío. Elimina el selector o añade declaraciones que tengan alguna utilidad."
+      }
+    ],
+    "no-duplicate-selectors": [
+      true,
+      {
+        "message": "Se ha detectado un selector duplicado. Unifica las reglas para evitar conflictos innecesarios en la cascada."
+      }
+    ],
+    "declaration-block-no-duplicate-properties": [
+      true,
+      {
+        "message": "Se ha detectado una propiedad duplicada dentro del mismo bloque. Conserva una única declaración para evitar ambigüedades."
+      }
+    ],
+    "selector-pseudo-element-colon-notation": [
+      "double",
+      {
+        "message": "Se ha detectado una notación antigua de pseudo-elementos. Utiliza la notación moderna con doble dos puntos, es decir, ::before y ::after."
+      }
+    ],
+    "color-named": [
+      "never",
+      {
+        "message": "Se ha detectado un color definido por nombre. Utiliza variables del proyecto o valores en formato hex/RGB para mantener la coherencia."
+      }
+    ],
+    "length-zero-no-unit": [
+      true,
+      {
+        "message": "Se ha detectado una unidad innecesaria en un valor cero. Utiliza 0 sin unidades para seguir las buenas prácticas."
+      }
+    ],
+    "declaration-no-important": [
+      true,
+      {
+        "message": "Se ha detectado el uso de !important. Si es necesario es que hay problema de arquitectura o de especificidad."
+      }
+    ],
+    "selector-max-universal": [
+      0,
+      {
+        "message": "Se ha detectado el uso del selector universal (*). Suprímelo para no afectar de forma global a la cascada."
+      }
+    ],
+    "no-descending-specificity": [
+      true,
+      {
+        "message": "Se ha detectado un orden de selectores que puede generar conflictos de especificidad. Reordena las reglas de menor a mayor especificidad."
+      }
+    ],
+    "order/properties-alphabetical-order": [
+      true,
+      {
+        "message": "Se ha detectado un orden no alfabético de propiedades. Órdenalas alfabéticamente para mantener este criterio coherente."
+      }
+    ]
+  }
+}

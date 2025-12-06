@@ -1,7 +1,18 @@
-/**
- * Import any npm dependencies in this file
- * see commented examples below
- */
+/* ==========================================================================
+   DEPENDENCIAS
+   Se importan librerías externas y se carga Bootstrap.
+   ========================================================================== */
 
-// @import "some-node-module";
-// @import "@some-company/some-node-module";
+@import "npm:@fortawesome/fontawesome-free/css/all.css";
+@import "npm:lightgallery/css/lightgallery.css";
+
+@layer bootstrap, reset, layout, components, utilities;
+
+@layer bootstrap {
+  /* Variables del proyecto y overrides Sass de Bootstrap */
+  @import "variables";
+  @import "bootstrap/scss/bootstrap";
+
+  /* Personalizaciones globales de componentes Bootstrap */
+  @import "layouts/bootstrap-custom";
+}

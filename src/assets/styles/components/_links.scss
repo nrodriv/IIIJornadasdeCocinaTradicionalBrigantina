@@ -1,0 +1,53 @@
+@use "../_variables" as variables;
+
+/* ==========================================================================
+   LINKS 
+   Estilos comunes de los enlaces en header y footer.
+   ========================================================================== */
+
+.uoc-header__link,
+.uoc-footer__link {
+  border-radius: 4px;
+  color: variables.$uoc-corporate;
+  display: block;
+  font-size: 1.2rem;
+  font-weight: bold;
+  line-height: 1.2;
+  padding: 0.5rem 0.75rem;
+  position: relative;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease, opacity 0.3s ease,
+    outline 0.3s ease;
+
+  &:hover,
+  &:focus {
+    background-color: transparent;
+    color: variables.$uoc-corporate;
+    outline: 3px solid variables.$uoc-masterbrand;
+    outline-offset: 2px;
+  }
+}
+
+/* Subrayado animado solo en el header */
+.uoc-header__link::after {
+  background-color: currentcolor;
+  content: "";
+  display: block;
+  height: 2px;
+  margin: 0.25rem auto 0;
+  transition: width 0.3s ease;
+  width: 0;
+}
+
+.uoc-header__link:hover::after,
+.uoc-header__link:focus::after {
+  width: 100%;
+}
+
+/* Estado de la página activa en navegación */
+.uoc-header__item--active > .uoc-header__link,
+.uoc-header__link[aria-current="page"] {
+  background-color: variables.$uoc-masterbrand;
+  color: variables.$uoc-corporate;
+  outline: none;
+}

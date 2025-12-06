@@ -1,0 +1,79 @@
+/* ==========================================================================
+   BOOTSTRAP CUSTOM
+   Ajustes globales de la edición de componentes Bootstrap.
+   ========================================================================== */
+
+/* --- Breadcrumb --- */
+.breadcrumb {
+  --bs-breadcrumb-divider-color: #{$uoc-corporate};
+  --bs-breadcrumb-item-active-color: #{$uoc-corporate};
+}
+
+.breadcrumb-item a {
+  color: $uoc-corporate;
+}
+
+/* --- Alert info --- */
+.alert-info {
+  --bs-alert-bg: rgba($uoc-masterbrand, 0.16);
+  --bs-alert-border-color: rgba($uoc-masterbrand, 0.4);
+  --bs-alert-color: $uoc-corporate;
+}
+
+/* --- Botones outline primary --- */
+.btn-outline-primary {
+  --bs-btn-active-bg: #{$uoc-masterbrand};
+  --bs-btn-active-border-color: #{$uoc-masterbrand};
+  --bs-btn-active-color: #{$uoc-corporate};
+  --bs-btn-border-color: #{$uoc-corporate};
+  --bs-btn-color: #{$uoc-corporate};
+  --bs-btn-hover-bg: #{$uoc-masterbrand};
+  --bs-btn-hover-border-color: #{$uoc-masterbrand};
+  --bs-btn-hover-color: #{$uoc-corporate};
+}
+
+/* --- Botones primarios --- */
+.btn-primary {
+  --bs-btn-active-color: #{$uoc-corporate};
+  --bs-btn-color: #{$uoc-corporate};
+  --bs-btn-hover-color: #{$uoc-corporate};
+}
+
+/* --- Textos de tarjetas --- */
+.card-subtitle {
+  color: $uoc-corporate;
+}
+
+.card-text {
+  color: $uoc-corporate;
+}
+
+/* --- Badges --- */
+.badge {
+  --bs-badge-color: #{$uoc-corporate};
+  color: var(--bs-badge-color);
+}
+
+/* --- Blockquote --- */
+.blockquote {
+  border-left: 4px solid $uoc-masterbrand;
+  color: $uoc-corporate;
+  font-style: italic;
+  padding-left: 1rem;
+}
+
+.blockquote-footer {
+  color: $uoc-corporate;
+}
+
+/* --- List group (listado de ediciones pasadas y otros list-group) --- */
+.list-group-item {
+  border-color: rgba($uoc-corporate, 0.06);
+  color: $uoc-corporate;
+}
+
+.list-group-item.active {
+  background-color: rgba($uoc-masterbrand, 0.18);
+  border-color: rgba($uoc-masterbrand, 0.6);
+  color: $uoc-corporate;
+}

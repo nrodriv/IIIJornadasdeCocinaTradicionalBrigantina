@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <!-- Metadatos principales -->
+    <meta charset="utf-8" />
+    <meta
+      name="description"
+      content="Programa de masterclasses y ponentes de las Jornadas de Cocina Tradicional Brigantina en Bragança."
+    />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" href="./assets/images/favicon.svg" type="image/png" />
+    <link rel="stylesheet" href="./assets/styles/main.scss" />
+    <title>
+      Masterclasses · El sabor de Trás-os-Montes · Jornadas de Cocina
+      Tradicional Brigantina
+    </title>
+  </head>
+
+  <body class="uoc-home">
+    <!-- Enlace de salto para accesibilidad -->
+    <a class="uoc-skip-link" href="#main-content">Saltar al contenido</a>
+
+    <!-- Cabecera compartida -->
+    <include src="views/header.html"></include>
+
+    <main class="uoc-home__main" id="main-content">
+      <!-- Sección principal de masterclasses -->
+      <section class="uoc-masterclasses" data-container="masterclasses">
+        <!-- Breadcumb -->
+        <nav
+          class="uoc-masterclasses__breadcrumb"
+          aria-label="Ruta de navegación"
+        >
+          <ol class="breadcrumb mb-2 mb-md-3">
+            <li class="breadcrumb-item">
+              <a href="index.html" class="link-primary">Inicio</a>
+            </li>
+            <li class="breadcrumb-item active" aria-current="page">
+              Masterclasses
+            </li>
+          </ol>
+        </nav>
+
+        <!-- Cabecera de la sección -->
+        <header class="uoc-masterclasses__header text-center">
+          <h1 class="uoc-masterclasses__title">
+            Masterclasses: ponentes confirmados
+          </h1>
+          <p class="uoc-masterclasses__intro lead">
+            Seis sesiones únicas para descubrir los secretos de la cocina
+            brigantina de la mano de chefs, productores y divulgadores de las
+            Tierras de Trás-os-Montes.
+          </p>
+
+          <div class="alert alert-info uoc-masterclasses__note" role="status">
+            Programa sujeto a cambios.
+          </div>
+        </header>
+
+        <!-- Retícula de ponentes -->
+        <section
+          class="uoc-masterclasses__grid"
+          aria-label="Listado de ponentes de las masterclasses"
+        >
+          <article class="uoc-masterclasses__item">
+            <div class="uoc-masterclasses__card card h-100">
+              <img
+                src="./assets/images/speaker1.jpg?as=webp&width=400"
+                alt="Fotografía de la chef Sara Teixeira"
+                class="uoc-masterclasses__photo card-img-top"
+                loading="lazy"
+                decoding="async"
+              />
+
+              <div class="card-body">
+                <h2 class="uoc-masterclasses__name card-title h5">
+                  Sara Teixeira
+                </h2>
+                <p class="uoc-masterclasses__role card-subtitle mb-2">
+                  Chef ejecutiva · Restaurante O Lume
+                </p>
+                <p class="uoc-masterclasses__description card-text small">
+                  Cocina de proximidad basada en productos de otoño/invierno:
+                  botillo, casulas, castañas y embutidos tradicionales.
+                </p>
+
+                <div
+                  class="uoc-masterclasses__tags d-flex flex-wrap gap-2 mt-2"
+                >
+                  <span class="badge rounded-pill uoc-badge-primary">
+                    Gastronomía
+                  </span>
+                  <span class="badge rounded-pill uoc-badge-primary">
+                    Km 0
+                  </span>
+                </div>
+
+                <button
+                  type="button"
+                  class="uoc-masterclasses__button btn btn-outline-primary btn-sm mt-3"
+                >
+                  Ver masterclass
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="uoc-masterclasses__item">
+            <div class="uoc-masterclasses__card card h-100">
+              <img
+                src="./assets/images/speaker2.jpg?as=webp&width=400"
+                alt="Fotografía del maestro panadero Nuno Moreira"
+                class="uoc-masterclasses__photo card-img-top"
+                loading="lazy"
+                decoding="async"
+              />
+
+              <div class="card-body">
+                <h2 class="uoc-masterclasses__name card-title h5">
+                  Nuno Moreira
+                </h2>
+                <p class="uoc-masterclasses__role card-subtitle mb-2">
+                  Padeiro Artesanal · Padaria Trigo Velho
+                </p>
+                <p class="uoc-masterclasses__description card-text small">
+                  Panes de fermentación lenta, masa madre a base de vino,
+                  repostería típica brigantina y postres de vocación navideña.
+                </p>
+
+                <div
+                  class="uoc-masterclasses__tags d-flex flex-wrap gap-2 mt-2"
+                >
+                  <span class="badge rounded-pill uoc-badge-primary">
+                    Panadería
+                  </span>
+                  <span class="badge rounded-pill uoc-badge-primary">
+                    Tradición
+                  </span>
+                </div>
+
+                <button
+                  type="button"
+                  class="uoc-masterclasses__button btn btn-outline-primary btn-sm mt-3"
+                >
+                  Ver masterclass
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="uoc-masterclasses__item">
+            <div class="uoc-masterclasses__card card h-100">
+              <img
+                src="./assets/images/speaker3.jpg?as=webp&width=400"
+                alt="Fotografía de la sumiller Inês Santos"
+                class="uoc-masterclasses__photo card-img-top"
+                loading="lazy"
+                decoding="async"
+              />
+
+              <div class="card-body">
+                <h2 class="uoc-masterclasses__name card-title h5">
+                  Inês Santos
+                </h2>
+                <p class="uoc-masterclasses__role card-subtitle mb-2">
+                  Sumiller · Rutas del Vino de Trás-os-Montes
+                </p>
+                <p class="uoc-masterclasses__description card-text small">
+                  Maridajes sorprendentes con vinos de Montesinho, envejecidos
+                  en barricas de nogal y roble.
+                </p>
+
+                <div
+                  class="uoc-masterclasses__tags d-flex flex-wrap gap-2 mt-2"
+                >
+                  <span class="badge rounded-pill uoc-badge-primary">
+                    Vino
+                  </span>
+                  <span class="badge rounded-pill uoc-badge-primary">
+                    Cata guiada
+                  </span>
+                </div>
+
+                <button
+                  type="button"
+                  class="uoc-masterclasses__button btn btn-outline-primary btn-sm mt-3"
+                >
+                  Ver masterclass
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="uoc-masterclasses__item">
+            <div class="uoc-masterclasses__card card h-100">
+              <img
+                src="./assets/images/speaker4.jpg?as=webp&width=400"
+                alt="Fotografía del productor Vasco Martins"
+                class="uoc-masterclasses__photo card-img-top"
+                loading="lazy"
+                decoding="async"
+              />
+
+              <div class="card-body">
+                <h2 class="uoc-masterclasses__name card-title h5">
+                  Vasco Martins
+                </h2>
+                <p class="uoc-masterclasses__role card-subtitle mb-2">
+                  Productor de alubias y lentejas · Valle de Sabor
+                </p>
+                <p class="uoc-masterclasses__description card-text small">
+                  De la huerta a la mesa: cultivo sostenible de legumbres,
+                  técnicas de remojo y cocción para crear platos sorprendentes.
+                </p>
+
+                <div
+                  class="uoc-masterclasses__tags d-flex flex-wrap gap-2 mt-2"
+                >
+                  <span class="badge rounded-pill uoc-badge-primary">
+                    Producto local
+                  </span>
+                  <span class="badge rounded-pill uoc-badge-primary">
+                    Agroecología
+                  </span>
+                </div>
+
+                <button
+                  type="button"
+                  class="uoc-masterclasses__button btn btn-outline-primary btn-sm mt-3"
+                >
+                  Ver masterclass
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="uoc-masterclasses__item">
+            <div class="uoc-masterclasses__card card h-100">
+              <img
+                src="./assets/images/speaker5.jpg?as=webp&width=400"
+                alt="Vasco Martins de la repostera Vânia Correia"
+                class="uoc-masterclasses__photo card-img-top"
+                loading="lazy"
+                decoding="async"
+              />
+
+              <div class="card-body">
+                <h2 class="uoc-masterclasses__name card-title h5">
+                  Vânia Correia
+                </h2>
+                <p class="uoc-masterclasses__role card-subtitle mb-2">
+                  Repostera · Doces da Aldeia
+                </p>
+                <p class="uoc-masterclasses__description card-text small">
+                  Postres tradicionales reinterpretados con harina de frutos
+                  secos: nueces y avellanas como base de bizcochos.
+                </p>
+
+                <div
+                  class="uoc-masterclasses__tags d-flex flex-wrap gap-2 mt-2"
+                >
+                  <span class="badge rounded-pill uoc-badge-primary">
+                    Repostería
+                  </span>
+                  <span class="badge rounded-pill uoc-badge-primary">
+                    Dulces típicos
+                  </span>
+                </div>
+
+                <button
+                  type="button"
+                  class="uoc-masterclasses__button btn btn-outline-primary btn-sm mt-3"
+                >
+                  Ver masterclass
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="uoc-masterclasses__item">
+            <div class="uoc-masterclasses__card card h-100">
+              <img
+                src="./assets/images/speaker6.jpg?as=webp&width=400"
+                alt="Vânia Correia de la investigadora Filipa Simões"
+                class="uoc-masterclasses__photo card-img-top"
+                loading="lazy"
+                decoding="async"
+              />
+
+              <div class="card-body">
+                <h2 class="uoc-masterclasses__name card-title h5">
+                  Filipa Simões
+                </h2>
+                <p class="uoc-masterclasses__role card-subtitle mb-2">
+                  Historiadora gastronómica · Universidad del Alto Minho
+                </p>
+                <p class="uoc-masterclasses__description card-text small">
+                  Un recorrido por la historia del carnaval de los Caretos y su
+                  relación con los festejos de invierno.
+                </p>
+
+                <div
+                  class="uoc-masterclasses__tags d-flex flex-wrap gap-2 mt-2"
+                >
+                  <span class="badge rounded-pill uoc-badge-primary">
+                    Cultura
+                  </span>
+                  <span class="badge rounded-pill uoc-badge-primary">
+                    Tradición oral
+                  </span>
+                </div>
+
+                <button
+                  type="button"
+                  class="uoc-masterclasses__button btn btn-outline-primary btn-sm mt-3"
+                >
+                  Ver masterclass
+                </button>
+              </div>
+            </div>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <!-- Pie común a toda la web -->
+    <include src="views/footer.html"></include>
+    <script src="./assets/scripts/main.js" type="module"></script>
+  </body>
+</html>

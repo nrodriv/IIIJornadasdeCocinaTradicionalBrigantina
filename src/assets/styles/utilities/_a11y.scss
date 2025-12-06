@@ -1,0 +1,61 @@
+@use "../variables";
+
+/* ==========================================================================
+   UTILIDADES DE ACCESIBILIDAD
+   Patrones de apoyo para navegación por teclado, salto de contenido
+   y reduccir el movimiento de las transiciones.
+   ========================================================================== */
+
+@layer utilities {
+  .uoc-skip-link {
+    height: 1px;
+    left: -999px;
+    overflow: hidden;
+    position: absolute;
+    top: auto;
+    width: 1px;
+
+    &:focus {
+      background-color: variables.$uoc-masterbrand;
+      border-radius: 4px;
+      color: variables.$uoc-corporate;
+      font-weight: 700;
+      height: auto;
+      left: 1rem;
+      padding: 0.5rem 0.75rem;
+      top: 1rem;
+      width: auto;
+      z-index: 9999;
+    }
+  }
+
+  .visually-hidden {
+    border: 0;
+    clip-path: inset(50%);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+  }
+
+  :focus-visible {
+    outline: 3px solid variables.$uoc-masterbrand;
+    outline-offset: 2px;
+  }
+
+  /* Se reducen las animaciones conocidas del proyecto y sus librerías */
+  @media (prefers-reduced-motion: reduce) {
+    .animate__animated,
+    .uoc-editions__thumb,
+    .uoc-footer__logo,
+    .uoc-header__link,
+    .uoc-header__logo,
+    .uoc-poster__highlight-card {
+      animation: none;
+      transition: none;
+    }
+  }
+}

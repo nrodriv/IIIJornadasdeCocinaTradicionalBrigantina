@@ -1,59 +1,292 @@
 @use "../variables";
 
-* {
-  box-sizing: border-box;
-}
+/* ==========================================================================
+   HOME
+   Estilos específicos de la portada definiendo la estructura del póster.
+   Se realiza diseño responsive y se mantiene la arquitectura por capas.
+   ========================================================================== */
 
-body {
-  display: flex;
-  flex-direction: column;
-  height: 100vh;
-  margin: 0;
-  padding: 2rem;
-  font-family: variables.$font-family-sans-serif;
-  font-size: 16px;
-  line-height: 24px;
-  background-color: variables.$uoc-bg;
-  color: variables.$uoc-corporate;
-}
+@layer reset, layout, components;
 
-.uoc-container {
-  max-width: 800px;
-  margin: auto;
-  padding: 2rem;
-  border-radius: 2rem;
-  text-align: center;
-  background-color: #fff;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
-    0 2px 4px -1px rgba(0, 0, 0, 0.06);
-}
+@layer reset {
+  body.uoc-home {
+    background-color: variables.$uoc-bg;
+    color: variables.$uoc-corporate;
+    font-family: variables.$font-family-sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+    min-height: 100vh;
+  }
 
-.uoc-logo {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
-  margin-bottom: 1.5rem;
-  max-width: 200px;
-  height: auto;
-
-  @media (min-width: variables.$mqMinWidth) {
-    max-width: none;
+  img {
+    display: block;
+    max-width: 100%;
   }
 }
 
-.uoc-title {
-  font-family: variables.$font-family-serif;
-  font-size: 24px;
-  font-weight: 700;
-  color: variables.$uoc-corporate;
+@layer layout {
+  .uoc-home {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
 
-  @media (min-width: variables.$mqMinWidth) {
-    font-size: 36px;
+  .uoc-home__main {
+    background-color: #ffffff;
+    display: flex;
+    flex: 1 0 auto;
+    justify-content: center;
+    padding: 2rem 1.5rem 3rem;
+  }
+
+  .uoc-poster {
+    align-items: center;
+    container-name: poster;
+    container-type: inline-size;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin: 0 auto;
+    max-width: 1120px;
+    text-align: center;
+    width: 100%;
+  }
+
+  .uoc-poster__media-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 100%;
+  }
+
+  .uoc-poster__media {
+    border-radius: 1rem;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+  }
+
+  .uoc-poster__image {
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+  }
+
+  .uoc-poster__caption {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.3));
+    bottom: 0;
+    color: #ffffff;
+    left: 0;
+    padding: 0.85rem 1.1rem;
+    position: absolute;
+    right: 0;
+    text-align: left;
+  }
+
+  .uoc-poster__heading {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 0.9rem;
+    left: 50%;
+    padding: 1.1rem 1.6rem;
+    position: absolute;
+    text-align: center;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: min(90%, 34rem);
+    z-index: 2;
+  }
+
+  .uoc-poster__info {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+    max-width: 44rem;
+  }
+
+  .uoc-poster__highlights {
+    width: 100%;
+  }
+
+  .uoc-poster__details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .uoc-poster__date,
+  .uoc-poster__place {
+    margin: 0;
+  }
+
+  .uoc-poster__cta {
+    margin-top: 0.5rem;
+  }
+
+  @supports (display: grid) {
+    /* Tablet: 768px – 1023.98px */
+    @media (min-width: variables.$bp-tablet-min) and (max-width: variables.$bp-tablet-max) {
+      .uoc-poster__media-grid {
+        align-items: stretch;
+        display: grid;
+        gap: 1rem;
+        grid-auto-rows: auto;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .uoc-poster__media--hero,
+      .uoc-poster__media--market {
+        aspect-ratio: 3 / 2;
+      }
+
+      .uoc-poster__media--hero {
+        grid-column: 1 / 4;
+        grid-row: 1 / 3;
+      }
+
+      .uoc-poster__media--market {
+        grid-column: 4 / 5;
+        grid-row: 1 / 3;
+      }
+
+      .uoc-poster__media--claim {
+        grid-column: 1 / 5;
+        grid-row: 3 / 4;
+      }
+
+      .uoc-poster__media--details {
+        grid-column: 1 / 5;
+        grid-row: 4 / 5;
+      }
+    }
+
+    /* Desktop: desde 1024px y altura mínima 480px */
+    @media (min-width: variables.$bp-desktop-min) and (min-height: variables.$bp-short-screen-min-height) {
+      .uoc-poster__media-grid {
+        align-items: stretch;
+        display: grid;
+        gap: 1rem;
+        grid-auto-rows: auto;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .uoc-poster__media--hero,
+      .uoc-poster__media--market {
+        aspect-ratio: 3 / 2;
+      }
+
+      .uoc-poster__media--hero {
+        grid-column: 1 / 4;
+        grid-row: 1 / 3;
+      }
+
+      .uoc-poster__media--market {
+        grid-column: 4 / 5;
+        grid-row: 1 / 3;
+      }
+
+      .uoc-poster__media--claim {
+        grid-column: 1 / 2;
+        grid-row: 3 / 4;
+      }
+
+      .uoc-poster__media--details {
+        grid-column: 2 / 5;
+        grid-row: 3 / 4;
+      }
+    }
+  }
+
+  /* Container queries basadas en el ancho del póster */
+  @container poster (max-width: #{variables.$cp-poster-small-max}) {
+    .uoc-poster__title {
+      font-size: 1.75rem;
+    }
+
+    .uoc-poster__subtitle {
+      font-size: 1.125rem;
+    }
+
+    .uoc-poster__init {
+      font-size: 0.9375rem;
+    }
+  }
+
+  @container poster (min-width: #{variables.$cp-poster-large-min}) {
+    .uoc-poster__title {
+      font-size: 2.6rem;
+    }
+
+    .uoc-poster__subtitle {
+      font-size: 1.4rem;
+    }
+
+    .uoc-poster__claim {
+      font-size: 1.05rem;
+    }
+
+    .uoc-poster__init {
+      font-size: 1rem;
+    }
   }
 }
 
-.uoc-footer {
-  margin-top: 1.5rem;
-  font-size: 0.75rem;
-  text-align: center;
+@layer components {
+  .uoc-poster__title {
+    color: variables.$uoc-corporate;
+    font-family: variables.$font-family-serif;
+    font-weight: 700;
+    margin: 0;
+  }
+
+  .uoc-poster__subtitle {
+    color: variables.$uoc-corporate;
+    font-weight: 500;
+    margin: 0.35rem 0 0;
+  }
+
+  .uoc-poster__claim {
+    color: #ffffff;
+    font-size: 1.0625rem;
+    margin: 0;
+  }
+
+  .uoc-poster__init {
+    color: variables.$uoc-corporate;
+    margin: 0;
+  }
+
+  .uoc-poster__date,
+  .uoc-poster__place {
+    font-size: 0.9375rem;
+  }
+
+  .uoc-poster__caption--details .uoc-poster__date,
+  .uoc-poster__caption--details .uoc-poster__place {
+    font-size: 1.0625rem;
+  }
+
+  .uoc-poster__highlight-card {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 0.75rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+  }
+
+  .uoc-poster__highlight-body {
+    padding: 1rem 1.5rem 1.25rem;
+  }
+
+  .uoc-poster__highlight-badge {
+    background-color: variables.$uoc-masterbrand;
+    color: variables.$uoc-corporate;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    padding-inline: 0.75rem;
+  }
+
+  .uoc-poster__highlight-text {
+    margin: 0;
+  }
 }

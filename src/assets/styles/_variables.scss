@@ -1,12 +1,50 @@
+/* ==========================================================================
+   VARIABLES
+   Tipografías, colores, breakpoints y overrides de Bootstrap del proyecto.
+   ========================================================================== */
+
 @use "sass:color";
 
-$font-family-sans-serif: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-  "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
-  "Segoe UI Symbol";
+/* Tipos de letra */
+$font-family-sans-serif: -apple-system, "BlinkMacSystemFont", "Segoe UI",
+  "Roboto", "Helvetica Neue", "Arial", sans-serif, "Apple Color Emoji",
+  "Segoe UI Emoji", "Segoe UI Symbol";
 $font-family-serif: "Georgia", "Times New Roman", serif;
 
+/* Colores base del proyecto */
 $uoc-corporate: #000078;
 $uoc-masterbrand: #73edff;
 $uoc-bg: color.scale($uoc-masterbrand, $lightness: 70%);
 
-$mqMinWidth: 420px;
+/* Breakpoint por defecto del proyecto original (no se usa en ningún sitio) */
+$mq-min-width: 420px;
+
+/* ===============================
+   Breakpoints de viewport (width)
+   =============================== */
+$bp-tablet-min: 768px;
+$bp-tablet-max: 1023.98px;
+$bp-desktop-min: 1024px;
+
+/* ===============================
+   Breakpoints de viewport (height)
+   =============================== */
+$bp-short-screen-min-height: 480px;
+
+/* ====================================
+   Breakpoints de container (container)
+   ==================================== */
+$cp-poster-small-max: 36rem;
+$cp-poster-large-min: 48rem;
+
+$cp-masterclasses-small-max: 40rem;
+$cp-masterclasses-large-min: 56rem;
+
+/* Para la página de ediciones pasadas */
+$cp-editions-small-max: 40rem;
+$cp-editions-large-min: 56rem;
+
+/* ===========================
+   Overrides Sass de Bootstrap
+   =========================== */
+$primary: $uoc-masterbrand;

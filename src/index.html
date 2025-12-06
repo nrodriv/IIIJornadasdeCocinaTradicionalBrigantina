@@ -1,27 +1,192 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="es">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width">
-    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss"><!-- do not remove this line! -->
-    <title>UOC Boilerplate</title>
+    <!-- Metadatos principales -->
+    <meta charset="utf-8" />
+    <meta
+      name="description"
+      content="Descubre los mejores sabores del norte de Portugal con las III Jornadas de Cocina Tradicional Brigantina"
+    />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" href="./assets/images/favicon.svg" type="image/png" />
+    <link rel="stylesheet" href="./assets/styles/main.scss" />
+    <title>
+      El sabor de Trás-os-Montes · Jornadas de Cocina Tradicional Brigantina
+    </title>
   </head>
-  <body>
-    <div class="uoc-container">
-      <picture>
-        <source srcset="./assets/images/logo.png?as=webp&width=350" type="image/webp" />
-        <img src="./assets/images/logo.png?width=350" alt="Universitat Oberta de Catalunya" class="uoc-logo" />
-      </picture>
-      <h1 class="uoc-title">Hello, UOC!</h1>
-      <p>
-        This is a starter template for the Advanced HTML and CSS Tools courses
-        from the Master's Program in Multimedia Applications and the Master's
-        Program in Web App and Website Development at the Universitat Oberta de
-        Catalunya.
-      </p>
-    </div>
-    <include src="./views/footer.html"></include>
-    <script type="module" src="./assets/scripts/main.js"></script><!-- do not remove this line! -->
+
+  <body class="uoc-home">
+    <!-- Accesibilidad: salto directo al contenido principal -->
+    <a class="uoc-skip-link" href="#main-content">Saltar al contenido</a>
+
+    <!-- Cabecera global -->
+    <include src="views/header.html"></include>
+
+    <!-- Contenido principal -->
+    <main class="uoc-home__main" id="main-content">
+      <!-- Póster principal del evento -->
+      <section class="uoc-poster" data-container="poster">
+        <!-- Retícula de imágenes del póster -->
+        <div class="uoc-poster__media-grid">
+          <figure class="uoc-poster__media uoc-poster__media--hero">
+            <img
+              class="uoc-poster__image"
+              src="./assets/images/braganca-festival.jpg?as=webp&width=900"
+              srcset="
+                ./assets/images/braganca-festival.jpg?as=webp&width=900   900w,
+                ./assets/images/braganca-festival.jpg?as=webp&width=1400 1400w
+              "
+              sizes="(min-width: 1024px) 70vw, (min-width: 768px) 90vw, 100vw"
+              alt="Tabla de productos tradicionales de Trás-os-Montes"
+              decoding="async"
+            />
+            <!-- Título y subtítulo sobre el hero -->
+            <div class="uoc-poster__heading">
+              <h1 class="uoc-poster__title">El sabor de Trás-os-Montes</h1>
+              <h2 class="uoc-poster__subtitle">
+                III Jornadas de Cocina Tradicional Brigantina
+              </h2>
+            </div>
+          </figure>
+
+          <figure class="uoc-poster__media uoc-poster__media--market">
+            <img
+              class="uoc-poster__image"
+              src="./assets/images/poster-food.jpg?as=webp&width=600"
+              srcset="
+                ./assets/images/poster-food.jpg?as=webp&width=600 600w,
+                ./assets/images/poster-food.jpg?as=webp&width=900 900w
+              "
+              sizes="(min-width: 1024px) 25vw, (min-width: 768px) 35vw, 90vw"
+              alt="Degustación de productos típicos en Bragança"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+
+          <figure class="uoc-poster__media uoc-poster__media--claim">
+            <img
+              class="uoc-poster__image"
+              src="./assets/images/poster-caretos.jpg?as=webp&width=600"
+              srcset="
+                ./assets/images/poster-caretos.jpg?as=webp&width=600 600w,
+                ./assets/images/poster-caretos.jpg?as=webp&width=900 900w
+              "
+              sizes="(min-width: 1024px) 30vw, (min-width: 768px) 90vw, 90vw"
+              alt="Caretos tradicionales en el carnaval de Bragança"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption class="uoc-poster__caption uoc-poster__caption--claim">
+              <p class="uoc-poster__claim">
+                La esencia brigantina en un festival gastronómico y cultural
+                único en el mundo
+              </p>
+            </figcaption>
+          </figure>
+
+          <figure class="uoc-poster__media uoc-poster__media--details">
+            <img
+              class="uoc-poster__image"
+              src="./assets/images/poster-city.jpg?as=webp&width=800"
+              srcset="
+                ./assets/images/poster-city.jpg?as=webp&width=800   800w,
+                ./assets/images/poster-city.jpg?as=webp&width=1200 1200w
+              "
+              sizes="(min-width: 1024px) 50vw, (min-width: 768px) 90vw, 90vw"
+              alt="Vista nocturna del casco histórico de Bragança"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption
+              class="uoc-poster__caption uoc-poster__caption--details"
+            >
+              <!-- Datos clave del evento -->
+              <div class="uoc-poster__details">
+                <p class="uoc-poster__date">13–18 febrero 2026</p>
+                <p class="uoc-poster__place">
+                  Bragança · Plaza Camões y casco histórico
+                </p>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Texto de presentación y destacados -->
+        <div class="uoc-poster__info">
+          <p class="uoc-poster__init">
+            Cocineros reconocidos, productores locales y amantes de la
+            gastronomía se dan cita para celebrar el botillo, las casulas y la
+            cocina tradicional de las Tierras de Trás-os-Montes. Degustaciones,
+            mercado, masterclasses y el carnaval de los Caretos convierten
+            Bragança en el epicentro gastronómico y cultural del norte de
+            Portugal.
+          </p>
+
+          <!-- Bloque de highlights -->
+          <div class="uoc-poster__highlights row row-cols-1 row-cols-md-3 g-4">
+            <article class="uoc-poster__highlight col">
+              <div
+                class="uoc-poster__highlight-card card h-100 text-center border-0"
+              >
+                <div class="card-body uoc-poster__highlight-body">
+                  <span class="uoc-poster__highlight-badge badge rounded-pill">
+                    Gastronomía
+                  </span>
+                  <p class="uoc-poster__highlight-text card-text">
+                    Degustaciones, botillo, casulas y productos regionales.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="uoc-poster__highlight col">
+              <div
+                class="uoc-poster__highlight-card card h-100 text-center border-0"
+              >
+                <div class="card-body uoc-poster__highlight-body">
+                  <span class="uoc-poster__highlight-badge badge rounded-pill">
+                    Cultura
+                  </span>
+                  <p class="uoc-poster__highlight-text card-text">
+                    Conferencias, muestras artísticas y visitas a rincones
+                    emblemáticos.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="uoc-poster__highlight col">
+              <div
+                class="uoc-poster__highlight-card card h-100 text-center border-0"
+              >
+                <div class="card-body uoc-poster__highlight-body">
+                  <span class="uoc-poster__highlight-badge badge rounded-pill">
+                    Tradición
+                  </span>
+                  <p class="uoc-poster__highlight-text card-text">
+                    Carnaval de los Caretos y mascaradas transfronterizas.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Call to action principal -->
+          <a
+            href="masterclasses.html"
+            class="uoc-poster__cta btn btn-primary btn-lg"
+          >
+            Descubrir las actividades
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie común a toda la web -->
+    <include src="views/footer.html"></include>
+
+    <!-- Scripts de la web -->
+    <script src="./assets/scripts/main.js" type="module"></script>
   </body>
 </html>

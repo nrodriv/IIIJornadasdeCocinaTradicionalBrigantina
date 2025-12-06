@@ -1,0 +1,153 @@
+@use "../variables";
+
+/* ==========================================================================
+   FOOTER
+   Pie de página común a todas las páginas con datos de contacto y logo.
+   Definición de diseño mobile first y ajustes para tablet y desktop.
+   ========================================================================== */
+
+@layer layout {
+  .uoc-footer {
+    align-items: center;
+    background-color: variables.$uoc-bg;
+    display: flex;
+    flex-direction: column;
+    padding: 3rem 1.5rem 2rem;
+  }
+
+  .uoc-footer__main {
+    max-width: 1120px;
+    text-align: center;
+    width: 100%;
+  }
+
+  .uoc-footer__bottom {
+    align-items: center;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-top: 2rem;
+    max-width: 1120px;
+    padding-top: 1.5rem;
+    width: 100%;
+  }
+
+  .uoc-footer__brand {
+    align-items: center;
+    display: inline-flex;
+    justify-content: center;
+  }
+
+  .uoc-footer__nav {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .uoc-footer__social {
+    display: flex;
+    gap: 1rem;
+  }
+
+  .uoc-footer__contact {
+    display: flex;
+    gap: 1.25rem;
+    justify-content: center;
+    margin-top: 0.75rem;
+  }
+
+  @media (min-width: 768px) {
+    .uoc-footer__bottom {
+      align-items: center;
+      flex-direction: row;
+      justify-content: space-between;
+    }
+
+    .uoc-footer__nav {
+      flex-direction: row;
+      gap: 1.25rem;
+      justify-content: center;
+    }
+
+    .uoc-footer__contact {
+      justify-content: center;
+    }
+  }
+}
+
+@layer components {
+  .uoc-footer {
+    color: variables.$uoc-corporate;
+    font-size: 0.875rem;
+  }
+
+  .uoc-footer__text {
+    margin: 0;
+  }
+
+  .uoc-footer__logo-link {
+    line-height: 0;
+    text-decoration: none;
+  }
+
+  .uoc-footer__logo {
+    animation: uoc-footer-logo-blink 4s infinite ease-in-out;
+    background-color: variables.$uoc-corporate;
+    display: block;
+    height: 90px;
+
+    /* Máscara del logotipo */
+    -webkit-mask-image: url("../images/logo.svg");
+    mask-image: url("../images/logo.svg");
+
+    -webkit-mask-position: center;
+    mask-position: center;
+
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+
+    -webkit-mask-size: contain;
+    mask-size: contain;
+
+    width: 90px;
+  }
+
+  @keyframes uoc-footer-logo-blink {
+    0%,
+    100% {
+      opacity: 1;
+    }
+
+    50% {
+      opacity: 0.6;
+    }
+  }
+
+  .uoc-footer__link,
+  .uoc-footer__social-link {
+    color: variables.$uoc-corporate;
+    font-size: 0.8125rem;
+    text-decoration: none;
+  }
+
+  .uoc-footer__link:hover,
+  .uoc-footer__social-link:hover {
+    opacity: 0.75;
+  }
+
+  .uoc-footer__social-link i {
+    font-size: 1.1rem;
+  }
+
+  .uoc-footer__contact-link {
+    color: variables.$uoc-corporate;
+    font-size: 1.25rem;
+    text-decoration: none;
+  }
+
+  .uoc-footer__contact-link:hover {
+    opacity: 0.8;
+  }
+}

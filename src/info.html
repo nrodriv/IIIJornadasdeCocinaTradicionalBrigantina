@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <!-- Metadatos principales -->
+    <meta charset="utf-8" />
+    <meta
+      name="description"
+      content="Información general sobre las Jornadas de Cocina Tradicional Brigantina: contexto, recomendaciones y datos prácticos para disfrutar de Bragança."
+    />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" href="./assets/images/favicon.svg" type="image/png" />
+    <link rel="stylesheet" href="./assets/styles/main.scss" />
+    <title>
+      Información · El sabor de Trás-os-Montes · Jornadas de Cocina Tradicional
+      Brigantina
+    </title>
+  </head>
+
+  <body class="uoc-home">
+    <!-- Accesibilidad: salto directo al contenido -->
+    <a class="uoc-skip-link" href="#main-content">Saltar al contenido</a>
+
+    <!-- Cabecera común -->
+    <include src="views/header.html"></include>
+
+    <!-- Contenido principal -->
+    <main class="uoc-home__main" id="main-content">
+      <!-- Artículo informativo -->
+      <article class="uoc-article" data-container="article">
+        <!-- Breadcumb -->
+        <nav class="uoc-article__breadcrumb" aria-label="Ruta de navegación">
+          <ol class="breadcrumb mb-2 mb-md-3">
+            <li class="breadcrumb-item">
+              <a href="index.html" class="link-primary">Inicio</a>
+            </li>
+            <li class="breadcrumb-item active" aria-current="page">
+              Información
+            </li>
+          </ol>
+        </nav>
+
+        <!-- Imagen de portada del artículo -->
+        <header class="uoc-article__hero">
+          <figure class="uoc-article__hero-media">
+            <img
+              src="./assets/images/braganca-festival.jpg?as=webp&width=1400"
+              srcset="
+                ./assets/images/braganca-festival.jpg?as=webp&width=900   900w,
+                ./assets/images/braganca-festival.jpg?as=webp&width=1400 1400w
+              "
+              sizes="100vw"
+              class="uoc-article__hero-image"
+              alt="Mesa con productos tradicionales de las Tierras de Trás-os-Montes"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+
+          <div class="uoc-article__hero-overlay">
+            <div class="uoc-article__hero-panel text-center">
+              <div
+                class="uoc-article__hero-icon d-inline-flex align-items-center justify-content-center"
+                aria-hidden="true"
+              >
+                <i class="fa-solid fa-utensils"></i>
+              </div>
+
+              <p class="uoc-article__overline text-uppercase mb-1">
+                Jornadas de Cocina Tradicional Brigantina
+              </p>
+
+              <h1 class="uoc-article__title">Bragança, capital del invierno</h1>
+
+              <p class="uoc-article__meta">
+                Una guía para entender el espíritu de las jornadas.
+              </p>
+            </div>
+          </div>
+        </header>
+
+        <!-- Cuerpo del artículo -->
+        <div class="uoc-article__body">
+          <!-- Introducción -->
+          <section class="uoc-article__intro">
+            <div class="row gy-4 align-items-start">
+              <div class="col-md-4">
+                <h2 class="uoc-article__lead-title">
+                  Un festival para celebrar la cocina de las Tierras de
+                  Trás-os-Montes
+                </h2>
+              </div>
+
+              <div class="col-md-8">
+                <p class="uoc-article__text">
+                  Las Jornadas de Cocina Tradicional Brigantina nacen con la
+                  voluntad de reunir a cocineros, productores y amantes de la
+                  gastronomía en torno a los platos que han dado identidad a la
+                  región. Durante seis días, la plaza Camões y el casco
+                  histórico de Bragança se transforman en un gran escenario
+                  gastronómico.
+                </p>
+
+                <p class="uoc-article__text">
+                  A las degustaciones y masterclasses se suman un mercado de
+                  productos locales, actividades familiares y un programa
+                  cultural que conecta la cocina de invierno con el patrimonio,
+                  la música folklórica y las tradiciones del norte de Portugal.
+                  Todo ello con un objetivo claro: que quienes nos visitan
+                  descubran la hospitalidad brigantina y se lleven en la maleta
+                  nuevas recetas, historias y amigos.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Motivos principales -->
+          <section class="uoc-article__highlights">
+            <h2 class="uoc-article__section-title">
+              Tres motivos para no perderte esta edición
+            </h2>
+
+            <ol class="uoc-article__list list-unstyled">
+              <li class="uoc-article__list-item">
+                <span class="uoc-article__list-badge">1</span>
+                <strong>Sabores de invierno</strong>
+                <span class="uoc-article__list-text">
+                  Botillo, casulas, embutidos curados, frutos secos y panes de
+                  fermentación lenta componen un menú pensado para entrar en
+                  calor y compartirlo todo en buena compañía.
+                </span>
+              </li>
+
+              <li class="uoc-article__list-item">
+                <span class="uoc-article__list-badge">2</span>
+                <strong>Cocina en directo</strong>
+                <span class="uoc-article__list-text">
+                  Chefs, panaderos, sumilleres y productores muestran sus
+                  técnicas en masterclasses abiertas al público, con degustación
+                  incluida y una ronda para resolver dudas.
+                </span>
+              </li>
+
+              <li class="uoc-article__list-item">
+                <span class="uoc-article__list-badge">3</span>
+                <strong>Cultura y tradición</strong>
+                <span class="uoc-article__list-text">
+                  El carnaval de los Caretos y los relatos de la tradición oral
+                  convierten las jornadas en una experiencia que va mucho más
+                  allá de la mesa.
+                </span>
+              </li>
+            </ol>
+          </section>
+
+          <!-- Cita destacada -->
+          <section class="uoc-article__quote">
+            <blockquote class="uoc-article__blockquote blockquote">
+              <p>
+                «La cocina brigantina no es solo un recetario oral: es la
+                memoria de los inviernos compartidos, de las fiestas de pueblo
+                con la nieve cayendo y de las despensas llenas para toda la
+                familia.»
+              </p>
+              <footer class="uoc-article__blockquote-footer blockquote-footer">
+                Comité organizador de las Jornadas
+              </footer>
+            </blockquote>
+          </section>
+
+          <!-- Imagen de la ciudad -->
+          <section class="uoc-article__figure-section">
+            <figure class="uoc-article__figure figure">
+              <img
+                src="./assets/images/poster-city.jpg?as=webp&width=1200"
+                srcset="
+                  ./assets/images/poster-city.jpg?as=webp&width=800   800w,
+                  ./assets/images/poster-city.jpg?as=webp&width=1200 1200w
+                "
+                sizes="(min-width: 1024px) 70vw, (min-width: 768px) 90vw, 100vw"
+                class="uoc-article__figure-img figure-img img-fluid"
+                alt="Vista del casco histórico de Bragança"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption class="uoc-article__figure-caption figure-caption">
+                El casco histórico de Bragança acoge el mercado, las
+                masterclasses y buena parte de las actividades culturales.
+              </figcaption>
+            </figure>
+          </section>
+
+          <!-- Bloque de información práctica -->
+          <section class="uoc-article__practical">
+            <div class="row gy-4 align-items-center">
+              <div class="col-md-6">
+                <h2 class="uoc-article__section-title">
+                  Información práctica para visitantes
+                </h2>
+
+                <p class="uoc-article__text">
+                  Todas las actividades principales se concentran alrededor de
+                  la plaza Camões y del castillo de Bragança. El acceso a la
+                  mayor parte del programa es gratuito, aunque algunas
+                  masterclasses requieren inscripción previa a través del
+                  formulario disponible en la página de
+                  <a href="masterclasses.html">masterclasses</a>.
+                </p>
+
+                <p class="uoc-article__text">
+                  Para que puedas organizar tu visita con comodidad, te
+                  recomendamos llegar con antelación a las degustaciones más
+                  populares y consultar los horarios actualizados en la web o en
+                  los puntos de información repartidos por el recinto.
+                </p>
+
+                <ul class="uoc-article__checklist">
+                  <li>
+                    <strong>Fechas:</strong> del 13 al 18 de febrero de 2026.
+                  </li>
+                  <li>
+                    <strong>Ubicación principal:</strong> plaza Camões y casco
+                    histórico de Bragança.
+                  </li>
+                  <li>
+                    <strong>Accesibilidad:</strong> zonas adaptadas y
+                    recomendación de uso de calzado cómodo.
+                  </li>
+                  <li>
+                    <strong>Clima:</strong> noches extremadamente frías. Trae
+                    ropa de abrigo para disfrutar también de las actividades al
+                    aire libre.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="col-md-6">
+                <figure class="uoc-article__figure figure">
+                  <!-- Imagen de apoyo -->
+                  <img
+                    src="./assets/images/poster-food.jpg?as=webp&width=900"
+                    srcset="
+                      ./assets/images/poster-food.jpg?as=webp&width=600 600w,
+                      ./assets/images/poster-food.jpg?as=webp&width=900 900w
+                    "
+                    sizes="(min-width: 1024px) 50vw, (min-width: 768px) 40vw, 100vw"
+                    class="uoc-article__figure-img figure-img img-fluid"
+                    alt="Degustación de productos típicos durante las jornadas"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <figcaption
+                    class="uoc-article__figure-caption figure-caption"
+                  >
+                    Degustaciones comentadas para descubrir productos locales y
+                    maridajes con vinos de Trás-os-Montes.
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </section>
+
+          <!-- Cierre y recomendaciones -->
+          <section class="uoc-article__closing">
+            <h2 class="uoc-article__section-title">
+              Antes de venir, ten en cuenta…
+            </h2>
+
+            <p class="uoc-article__text">
+              Las jornadas son un evento gratuito, popular y abierto, pensado
+              tanto para público local como para visitantes de otras regiones.
+              Si viajas en grupo, es buena idea reservar con antelación en los
+              restaurantes participantes y consultar las propuestas especiales
+              vinculadas al programa oficial.
+            </p>
+
+            <p class="uoc-article__text">
+              Bragança dispone de una amplia oferta de alojamientos de
+              pequeña/mediana escala, casas rurales y hoteles familiares. En la
+              página de información turística del municipio encontrarás
+              recomendaciones actualizadas y sugerencias de rutas para completar
+              tu estancia en la región.
+            </p>
+
+            <p class="uoc-article__text">
+              Si quieres estar al día de los cambios de programa, nuevos
+              ponentes confirmados o actividades paralelas, te animamos a seguir
+              las redes sociales oficiales de la Cámara Municipal y a visitar
+              periódicamente esta web. Nuestro objetivo es que te sientas parte
+              de la comunidad brigantina desde el primer momento.
+            </p>
+          </section>
+        </div>
+      </article>
+    </main>
+
+    <!-- Pie común a toda la web -->
+    <include src="views/footer.html"></include>
+    <script src="./assets/scripts/main.js" type="module"></script>
+  </body>
+</html>

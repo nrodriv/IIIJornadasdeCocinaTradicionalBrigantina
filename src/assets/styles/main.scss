@@ -1,20 +1,9 @@
-/**
- * Use this file to import partials.
- * Do not include SCSS code in this file.
- */
-
- /**
- * Import dependencies
- */
 @use "dependencies";
-
-/**
- * Import layouts
- * It's a best practice to use a different partial for each page
- */
-
- @use "layouts/home";
-
-/**
- * Do NOT include anything else in this file!
- */
+@use "layouts/header";
+@use "layouts/home";
+@use "layouts/masterclasses"; 
+@use "layouts/footer";
+@use "components/links";
+@use "utilities/a11y";
+@use "layouts/info";
+@use "layouts/ediciones-pasadas";
